@@ -1,0 +1,368 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "H:\\\u0423\u041F\\\u041F\u0414\u042D\\ShoeApp\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{CA9120D6-8A5C-4B73-AB2C-A787B6AA0E35}|ShoeApp.csproj|H:\\\u0423\u041F\\\u041F\u0414\u042D\\ShoeApp\\loginform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CA9120D6-8A5C-4B73-AB2C-A787B6AA0E35}|ShoeApp.csproj|solutionrelative:loginform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CA9120D6-8A5C-4B73-AB2C-A787B6AA0E35}|ShoeApp.csproj|H:\\\u0423\u041F\\\u041F\u0414\u042D\\ShoeApp\\userform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CA9120D6-8A5C-4B73-AB2C-A787B6AA0E35}|ShoeApp.csproj|solutionrelative:userform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CA9120D6-8A5C-4B73-AB2C-A787B6AA0E35}|ShoeApp.csproj|h:\\\u0443\u043F\\\u043F\u0434\u044D\\shoeapp\\materialsform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CA9120D6-8A5C-4B73-AB2C-A787B6AA0E35}|ShoeApp.csproj|solutionrelative:materialsform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CA9120D6-8A5C-4B73-AB2C-A787B6AA0E35}|ShoeApp.csproj|H:\\\u0423\u041F\\\u041F\u0414\u042D\\ShoeApp\\mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{CA9120D6-8A5C-4B73-AB2C-A787B6AA0E35}|ShoeApp.csproj|solutionrelative:mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CA9120D6-8A5C-4B73-AB2C-A787B6AA0E35}|ShoeApp.csproj|H:\\\u0423\u041F\\\u041F\u0414\u042D\\ShoeApp\\mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CA9120D6-8A5C-4B73-AB2C-A787B6AA0E35}|ShoeApp.csproj|solutionrelative:mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CA9120D6-8A5C-4B73-AB2C-A787B6AA0E35}|ShoeApp.csproj|H:\\\u0423\u041F\\\u041F\u0414\u042D\\ShoeApp\\loginform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{CA9120D6-8A5C-4B73-AB2C-A787B6AA0E35}|ShoeApp.csproj|solutionrelative:loginform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CA9120D6-8A5C-4B73-AB2C-A787B6AA0E35}|ShoeApp.csproj|H:\\\u0423\u041F\\\u041F\u0414\u042D\\ShoeApp\\materialsmanagementform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CA9120D6-8A5C-4B73-AB2C-A787B6AA0E35}|ShoeApp.csproj|solutionrelative:materialsmanagementform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CA9120D6-8A5C-4B73-AB2C-A787B6AA0E35}|ShoeApp.csproj|H:\\\u0423\u041F\\\u041F\u0414\u042D\\ShoeApp\\loginform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CA9120D6-8A5C-4B73-AB2C-A787B6AA0E35}|ShoeApp.csproj|solutionrelative:loginform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CA9120D6-8A5C-4B73-AB2C-A787B6AA0E35}|ShoeApp.csproj|H:\\\u0423\u041F\\\u041F\u0414\u042D\\ShoeApp\\userform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CA9120D6-8A5C-4B73-AB2C-A787B6AA0E35}|ShoeApp.csproj|solutionrelative:userform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CA9120D6-8A5C-4B73-AB2C-A787B6AA0E35}|ShoeApp.csproj|H:\\\u0423\u041F\\\u041F\u0414\u042D\\ShoeApp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CA9120D6-8A5C-4B73-AB2C-A787B6AA0E35}|ShoeApp.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CA9120D6-8A5C-4B73-AB2C-A787B6AA0E35}|ShoeApp.csproj|H:\\\u0423\u041F\\\u041F\u0414\u042D\\ShoeApp\\applystyle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CA9120D6-8A5C-4B73-AB2C-A787B6AA0E35}|ShoeApp.csproj|solutionrelative:applystyle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CA9120D6-8A5C-4B73-AB2C-A787B6AA0E35}|ShoeApp.csproj|H:\\\u0423\u041F\\\u041F\u0414\u042D\\ShoeApp\\properties\\assemblyinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CA9120D6-8A5C-4B73-AB2C-A787B6AA0E35}|ShoeApp.csproj|solutionrelative:properties\\assemblyinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CA9120D6-8A5C-4B73-AB2C-A787B6AA0E35}|ShoeApp.csproj|H:\\\u0423\u041F\\\u041F\u0414\u042D\\ShoeApp\\mainform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CA9120D6-8A5C-4B73-AB2C-A787B6AA0E35}|ShoeApp.csproj|solutionrelative:mainform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CA9120D6-8A5C-4B73-AB2C-A787B6AA0E35}|ShoeApp.csproj|H:\\\u0423\u041F\\\u041F\u0414\u042D\\ShoeApp\\loginform.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}",
+      "RelativeMoniker": "D:0:0:{CA9120D6-8A5C-4B73-AB2C-A787B6AA0E35}|ShoeApp.csproj|solutionrelative:loginform.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CA9120D6-8A5C-4B73-AB2C-A787B6AA0E35}|ShoeApp.csproj|H:\\\u0423\u041F\\\u041F\u0414\u042D\\ShoeApp\\mainform.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}",
+      "RelativeMoniker": "D:0:0:{CA9120D6-8A5C-4B73-AB2C-A787B6AA0E35}|ShoeApp.csproj|solutionrelative:mainform.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CA9120D6-8A5C-4B73-AB2C-A787B6AA0E35}|ShoeApp.csproj|H:\\\u0423\u041F\\\u041F\u0414\u042D\\ShoeApp\\materialsform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CA9120D6-8A5C-4B73-AB2C-A787B6AA0E35}|ShoeApp.csproj|solutionrelative:materialsform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CA9120D6-8A5C-4B73-AB2C-A787B6AA0E35}|ShoeApp.csproj|H:\\\u0423\u041F\\\u041F\u0414\u042D\\ShoeApp\\userform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{CA9120D6-8A5C-4B73-AB2C-A787B6AA0E35}|ShoeApp.csproj|solutionrelative:userform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CA9120D6-8A5C-4B73-AB2C-A787B6AA0E35}|ShoeApp.csproj|H:\\\u0423\u041F\\\u041F\u0414\u042D\\ShoeApp\\materialsmanagementform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{CA9120D6-8A5C-4B73-AB2C-A787B6AA0E35}|ShoeApp.csproj|solutionrelative:materialsmanagementform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CA9120D6-8A5C-4B73-AB2C-A787B6AA0E35}|ShoeApp.csproj|H:\\\u0423\u041F\\\u041F\u0414\u042D\\ShoeApp\\materialsform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{CA9120D6-8A5C-4B73-AB2C-A787B6AA0E35}|ShoeApp.csproj|solutionrelative:materialsform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CA9120D6-8A5C-4B73-AB2C-A787B6AA0E35}|ShoeApp.csproj|H:\\\u0423\u041F\\\u041F\u0414\u042D\\ShoeApp\\app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{CA9120D6-8A5C-4B73-AB2C-A787B6AA0E35}|ShoeApp.csproj|solutionrelative:app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CA9120D6-8A5C-4B73-AB2C-A787B6AA0E35}|ShoeApp.csproj|H:\\\u0423\u041F\\\u041F\u0414\u042D\\ShoeApp\\userform.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}",
+      "RelativeMoniker": "D:0:0:{CA9120D6-8A5C-4B73-AB2C-A787B6AA0E35}|ShoeApp.csproj|solutionrelative:userform.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{00000000-0000-0000-0000-000000000000}|\u003CSolution\u003E|ShoeApp||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "UserForm.Designer.cs",
+              "DocumentMoniker": "H:\\\u0423\u041F\\\u041F\u0414\u042D\\ShoeApp\\UserForm.Designer.cs",
+              "RelativeDocumentMoniker": "UserForm.Designer.cs",
+              "ToolTip": "H:\\\u0423\u041F\\\u041F\u0414\u042D\\ShoeApp\\UserForm.Designer.cs",
+              "RelativeToolTip": "UserForm.Designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-04T09:54:50.104Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "LoginForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "DocumentMoniker": "H:\\\u0423\u041F\\\u041F\u0414\u042D\\ShoeApp\\LoginForm.cs",
+              "RelativeDocumentMoniker": "LoginForm.cs",
+              "ToolTip": "H:\\\u0423\u041F\\\u041F\u0414\u042D\\ShoeApp\\LoginForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "RelativeToolTip": "LoginForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-04T09:39:41Z",
+              "EditorCaption": " [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "LoginForm.cs",
+              "DocumentMoniker": "H:\\\u0423\u041F\\\u041F\u0414\u042D\\ShoeApp\\LoginForm.cs",
+              "RelativeDocumentMoniker": "LoginForm.cs",
+              "ToolTip": "H:\\\u0423\u041F\\\u041F\u0414\u042D\\ShoeApp\\LoginForm.cs",
+              "RelativeToolTip": "LoginForm.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABYAAABVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-04T06:54:41.676Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "MainForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "DocumentMoniker": "H:\\\u0423\u041F\\\u041F\u0414\u042D\\ShoeApp\\MainForm.cs",
+              "RelativeDocumentMoniker": "MainForm.cs",
+              "ToolTip": "C:\\Users\\222909071093-27\\Desktop\\ShoeApp\\MainForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-04T09:39:41.226Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "MainForm.cs",
+              "DocumentMoniker": "H:\\\u0423\u041F\\\u041F\u0414\u042D\\ShoeApp\\MainForm.cs",
+              "RelativeDocumentMoniker": "MainForm.cs",
+              "ToolTip": "H:\\\u0423\u041F\\\u041F\u0414\u042D\\ShoeApp\\MainForm.cs",
+              "RelativeToolTip": "MainForm.cs",
+              "ViewState": "AgIAABsBAAAAAAAAAADwv0IBAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-04T06:54:44.588Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "MaterialsForm.cs",
+              "DocumentMoniker": "H:\\\u0423\u041F\\\u041F\u0414\u042D\\ShoeApp\\MaterialsForm.cs",
+              "RelativeDocumentMoniker": "MaterialsForm.cs",
+              "ToolTip": "H:\\\u0423\u041F\\\u041F\u0414\u042D\\ShoeApp\\MaterialsForm.cs",
+              "RelativeToolTip": "MaterialsForm.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACcDAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-04T06:54:46.915Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "LoginForm.Designer.cs",
+              "DocumentMoniker": "H:\\\u0423\u041F\\\u041F\u0414\u042D\\ShoeApp\\LoginForm.Designer.cs",
+              "RelativeDocumentMoniker": "LoginForm.Designer.cs",
+              "ToolTip": "H:\\\u0423\u041F\\\u041F\u0414\u042D\\ShoeApp\\LoginForm.Designer.cs",
+              "RelativeToolTip": "LoginForm.Designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-04T09:55:06.744Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "MaterialsManagementForm.cs",
+              "DocumentMoniker": "H:\\\u0423\u041F\\\u041F\u0414\u042D\\ShoeApp\\MaterialsManagementForm.cs",
+              "RelativeDocumentMoniker": "MaterialsManagementForm.cs",
+              "ToolTip": "H:\\\u0423\u041F\\\u041F\u0414\u042D\\ShoeApp\\MaterialsManagementForm.cs",
+              "RelativeToolTip": "MaterialsManagementForm.cs",
+              "ViewState": "AgIAAE0CAAAAAAAAAAAAwHECAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-04T06:54:48.883Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "UserForm.cs",
+              "DocumentMoniker": "H:\\\u0423\u041F\\\u041F\u0414\u042D\\ShoeApp\\UserForm.cs",
+              "RelativeDocumentMoniker": "UserForm.cs",
+              "ToolTip": "H:\\\u0423\u041F\\\u041F\u0414\u042D\\ShoeApp\\UserForm.cs",
+              "RelativeToolTip": "UserForm.cs",
+              "ViewState": "AgIAACkAAAAAAAAAAAA9wG4AAAA+AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-04T07:49:36.237Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Program.cs",
+              "DocumentMoniker": "H:\\\u0423\u041F\\\u041F\u0414\u042D\\ShoeApp\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "H:\\\u0423\u041F\\\u041F\u0414\u042D\\ShoeApp\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-04T09:45:10.867Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "ApplyStyle.cs",
+              "DocumentMoniker": "H:\\\u0423\u041F\\\u041F\u0414\u042D\\ShoeApp\\ApplyStyle.cs",
+              "RelativeDocumentMoniker": "ApplyStyle.cs",
+              "ToolTip": "H:\\\u0423\u041F\\\u041F\u0414\u042D\\ShoeApp\\ApplyStyle.cs",
+              "RelativeToolTip": "ApplyStyle.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAIoAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-04T07:55:54.123Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "AssemblyInfo.cs",
+              "DocumentMoniker": "H:\\\u0423\u041F\\\u041F\u0414\u042D\\ShoeApp\\Properties\\AssemblyInfo.cs",
+              "RelativeDocumentMoniker": "Properties\\AssemblyInfo.cs",
+              "ToolTip": "H:\\\u0423\u041F\\\u041F\u0414\u042D\\ShoeApp\\Properties\\AssemblyInfo.cs",
+              "RelativeToolTip": "Properties\\AssemblyInfo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-04T09:56:24.687Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "MainForm.Designer.cs",
+              "DocumentMoniker": "H:\\\u0423\u041F\\\u041F\u0414\u042D\\ShoeApp\\MainForm.Designer.cs",
+              "RelativeDocumentMoniker": "MainForm.Designer.cs",
+              "ToolTip": "H:\\\u0423\u041F\\\u041F\u0414\u042D\\ShoeApp\\MainForm.Designer.cs",
+              "RelativeToolTip": "MainForm.Designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-04T09:55:10.297Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "LoginForm.resx",
+              "DocumentMoniker": "H:\\\u0423\u041F\\\u041F\u0414\u042D\\ShoeApp\\LoginForm.resx",
+              "RelativeDocumentMoniker": "LoginForm.resx",
+              "ToolTip": "H:\\\u0423\u041F\\\u041F\u0414\u042D\\ShoeApp\\LoginForm.resx",
+              "RelativeToolTip": "LoginForm.resx",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001005|",
+              "WhenOpened": "2025-12-04T09:55:08.095Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "MainForm.resx",
+              "DocumentMoniker": "H:\\\u0423\u041F\\\u041F\u0414\u042D\\ShoeApp\\MainForm.resx",
+              "RelativeDocumentMoniker": "MainForm.resx",
+              "ToolTip": "H:\\\u0423\u041F\\\u041F\u0414\u042D\\ShoeApp\\MainForm.resx",
+              "RelativeToolTip": "MainForm.resx",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001005|",
+              "WhenOpened": "2025-12-04T09:45:14.18Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "MaterialsForm.Designer.cs",
+              "DocumentMoniker": "H:\\\u0423\u041F\\\u041F\u0414\u042D\\ShoeApp\\MaterialsForm.Designer.cs",
+              "RelativeDocumentMoniker": "MaterialsForm.Designer.cs",
+              "ToolTip": "H:\\\u0423\u041F\\\u041F\u0414\u042D\\ShoeApp\\MaterialsForm.Designer.cs",
+              "RelativeToolTip": "MaterialsForm.Designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-04T09:55:14.891Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "UserForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "DocumentMoniker": "H:\\\u0423\u041F\\\u041F\u0414\u042D\\ShoeApp\\UserForm.cs",
+              "RelativeDocumentMoniker": "UserForm.cs",
+              "ToolTip": "H:\\\u0423\u041F\\\u041F\u0414\u042D\\ShoeApp\\UserForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "RelativeToolTip": "UserForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-04T09:39:45.907Z",
+              "EditorCaption": " [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "MaterialsManagementForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "DocumentMoniker": "H:\\\u0423\u041F\\\u041F\u0414\u042D\\ShoeApp\\MaterialsManagementForm.cs",
+              "RelativeDocumentMoniker": "MaterialsManagementForm.cs",
+              "ToolTip": "C:\\Users\\222909071093-27\\Desktop\\ShoeApp\\MaterialsManagementForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-04T09:39:44.703Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "App.config",
+              "DocumentMoniker": "H:\\\u0423\u041F\\\u041F\u0414\u042D\\ShoeApp\\App.config",
+              "RelativeDocumentMoniker": "App.config",
+              "ToolTip": "H:\\\u0423\u041F\\\u041F\u0414\u042D\\ShoeApp\\App.config",
+              "RelativeToolTip": "App.config",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2025-12-04T09:45:03.926Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "UserForm.resx",
+              "DocumentMoniker": "H:\\\u0423\u041F\\\u041F\u0414\u042D\\ShoeApp\\UserForm.resx",
+              "RelativeDocumentMoniker": "UserForm.resx",
+              "ToolTip": "H:\\\u0423\u041F\\\u041F\u0414\u042D\\ShoeApp\\UserForm.resx",
+              "RelativeToolTip": "UserForm.resx",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001005|",
+              "WhenOpened": "2025-12-04T09:54:50.833Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "MaterialsForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "DocumentMoniker": "H:\\\u0423\u041F\\\u041F\u0414\u042D\\ShoeApp\\MaterialsForm.cs",
+              "RelativeDocumentMoniker": "MaterialsForm.cs",
+              "ToolTip": "C:\\Users\\222909071093-27\\Desktop\\ShoeApp\\MaterialsForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-04T09:39:42.971Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "ShoeApp",
+              "DocumentMoniker": "H:\\\u0423\u041F\\\u041F\u0414\u042D\\ShoeApp\\ShoeApp.csproj",
+              "RelativeDocumentMoniker": "ShoeApp.csproj",
+              "ToolTip": "H:\\\u0423\u041F\\\u041F\u0414\u042D\\ShoeApp\\ShoeApp.csproj",
+              "RelativeToolTip": "ShoeApp.csproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2025-12-04T09:45:06.254Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
